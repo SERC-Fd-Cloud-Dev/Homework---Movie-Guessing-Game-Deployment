@@ -10,7 +10,7 @@
         "ghcr.io/devcontainers/features/node:2": {
           "version": "26"
         }
-    }
+    },
 
     // Use 'forwardPorts' to make a list of ports inside the container available locally.
     "forwardPorts": [
