@@ -1,0 +1,47 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #fff9f2;
+  background: #191525;
+  line-height: 1.5;
+  --line: #635678;
+  --muted: #dad1e3;
+  --accent: #f4cb88;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.game { width: min(730px, 100% - 2.5rem); margin: 0 auto; padding: 4rem 0 2rem; }
+h1 { font-size: clamp(2rem, 6vw, 3.75rem); line-height: 1.05; margin: 0 0 1rem; letter-spacing: -0.03em; }
+.intro { color: var(--muted); max-width: 34rem; margin: 0 0 1.75rem; }
+.connection {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.75rem 1.5rem; padding: 1rem 1.1rem; border: 1px solid var(--line);
+  border-radius: 12px; margin-bottom: 1.1rem; background: #211b2f;
+}
+.connection p { color: var(--muted); margin: 0.25rem 0 0; font-size: 0.9rem; }
+.available { color: #a7e3ba; }
+.unavailable { color: #ffb7ac; }
+.panel { padding: clamp(1rem, 5vw, 2rem); background: #2c2440; border-radius: 14px; }
+form { display: grid; grid-template-columns: 1fr auto; gap: 0.8rem; align-items: end; }
+form + form { margin-top: 1.3rem; }
+label { display: block; font-weight: 650; margin: 0 0 0.35rem; }
+input, button { font: inherit; min-height: 44px; border-radius: 7px; }
+input { width: 100%; color: #fff; background: #1b1628; border: 1px solid #a18fb8; padding: 0.42rem 0.65rem; }
+button { background: var(--accent); border: 1px solid var(--accent); color: #241c20; padding: 0.42rem 0.85rem; font-weight: 700; cursor: pointer; }
+button.secondary { background: transparent; color: var(--accent); }
+button:disabled, input:disabled { opacity: 0.65; cursor: default; }
+:focus-visible { outline: 3px solid #83d6ff; outline-offset: 3px; }
+.clue {
+  display: flex; flex-wrap: wrap; gap: 1rem 2.6rem; padding: 1rem 0 1rem 1rem;
+  border-left: 3px solid var(--accent); margin: 1.2rem 0;
+}
+dt { color: var(--muted); }
+dd { margin: 0; font-size: 1.45rem; font-weight: 700; }
+.feedback { min-height: 1.5rem; margin: 1rem 0 0; }
+footer { margin-top: 2rem; color: var(--muted); font-size: 0.9rem; }
+footer img { width: 96px; height: auto; }
+@media (max-width: 460px) {
+  .game { padding-top: 2.25rem; }
+  form { grid-template-columns: 1fr; }
+  form button { justify-self: start; }
+}
