@@ -1,4 +1,4 @@
-# Lab - <Title>
+# Homework Lab - Movie Guessing Game Deployment
 
 <Brief description and overview>
 
